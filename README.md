@@ -30,7 +30,7 @@ App Android que transforma **textos, PDFs e fotos** em cartões de vocabulário 
 <td width="33%" valign="top">
 
 **🤖 IA no servidor**<br>
-Gemini chamado só pela API, com limites de uso e custo por usuário
+Gemini chamado só pela API, com limites de uso e custo, e resultado da correção conferido no servidor
 
 </td>
 <td width="33%" valign="top">
@@ -41,28 +41,28 @@ Texto, PDF ou foto; a IA avisa se a imagem está desfocada ou escura
 </td>
 <td width="33%" valign="top">
 
-**🧠 Revisão espaçada**<br>
-Algoritmo FSRS decide quando cada palavra deve voltar
+**🧠 Prática com as suas palavras**<br>
+Frases geradas a partir do seu vocabulário, correção explicada em português e revisão espaçada (FSRS)
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-**🔐 Contas e privacidade**<br>
-Login por e-mail ou Google e registro de aceites (LGPD)
+**🎯 Sugestões por nível**<br>
+Palavras sugeridas de A1 a C2 (listas CEFR-J e Octanove) para quem ainda tem pouco vocabulário
 
 </td>
 <td width="33%" valign="top">
 
-**🐳 Deploy próprio**<br>
-Servidor Linux próprio com Docker Compose, HTTPS e monitoramento de uso e custos
+**🏆 Desafios e ranking**<br>
+Desafios diários, semanais e mensais, níveis e ranking opcional com apelido
 
 </td>
 <td width="33%" valign="top">
 
-**🧪 Qualidade**<br>
-Testes automatizados, testes de fumaça da API e decisões documentadas (ADRs)
+**🧪 Engenharia de verdade**<br>
+CI em cada pull request, lint zerado e 26 especificações com critérios de aceitação
 
 </td>
 </tr>
@@ -86,9 +86,12 @@ Testes automatizados, testes de fumaça da API e decisões documentadas (ADRs)
 | **API** | REST em Hono (Node.js), PostgreSQL com Drizzle ORM, validação com Zod, login por e-mail/senha e Google (Better Auth) |
 | **IA** | Google Gemini chamado só pelo servidor, com limites de uso e custo e registro de cada chamada |
 | **Importação** | Texto, PDF e foto; a foto passa por IA multimodal que também avalia a qualidade da imagem |
-| **Estudo** | Revisão espaçada com o algoritmo FSRS |
+| **Prática** | Escrita (PT → EN), tradução (EN → PT) e escrita guiada em 20 temas, com revisão espaçada pelo algoritmo FSRS |
+| **Sugestões** | Palavras por nível a partir das listas CEFR-J (A1 a B2) e Octanove (C1 e C2), sem IA |
+| **Gamificação** | Desafios, XP calculado só no servidor, níveis e ranking opcional com apelido sorteado |
 | **Infra** | Servidor Linux em nuvem, Docker Compose, HTTPS com Caddy e painel interno de uso e custos |
-| **Qualidade** | Testes automatizados das regras de correção, testes de fumaça da API, ADRs, SDD, revisão de segurança e registro de aceites (LGPD) |
+| **Qualidade** | CI no GitHub Actions nos dois repositórios (tipos, testes do app, migrações e regressão da API com Gemini falso) e, no app, lint travado em zero |
+| **Processo** | Desenvolvimento guiado por especificação: 26 specs com critérios de aceitação, ADRs, SDD, modelo de ameaças, levantamento LGPD e mudanças sempre por pull request |
 
 **Experimento:** comparei um modelo local (qwen3:8b via Ollama) com o Gemini 3.5 Flash-Lite em 62 casos rotulados: 85% × 78% de aprovação e tempo mediano de 1,6 s × 3,9 s. O experimento ficou num ramo separado e não foi para produção.
 </details>
@@ -120,8 +123,8 @@ Testes automatizados, testes de fumaça da API e decisões documentadas (ADRs)
 </p>
 
 <p align="center">
-  <b>Também uso:</b> Expo · Hono · Drizzle ORM · Zod · Jest · Caddy · Trello (Kanban)<br>
-  <b>Estudando agora:</b> Teste de software (base ISTQB) · Python · Power BI
+  <b>Também uso:</b> Expo · Hono · Drizzle ORM · Zod · Jest · GitHub Actions · Caddy · Trello (Kanban)<br>
+  <b>Estudando agora:</b> Python e FastAPI · AWS (Cloud Practitioner) · Postman
 </p>
 
 <!-- ===================== ESTATÍSTICAS ===================== -->
